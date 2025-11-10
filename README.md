@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**birucan/birucan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hello, I'm Tomás Kavanagh 👋
+##  Visit my portfolio site:
+[![site](https://skillicons.dev/icons?i=react)](https://birucan.cc)
 
-Here are some ideas to get you started:
+[birucan.cc](http://birucan.cc)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Or contact me via:
+[![linkedin](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/tomas-kavanagh)
+[![contact](https://skillicons.dev/icons?i=gmail)](mailto:t.kavanaghleon@gmail.com)
+
+
+## Stack 
+![My Skills](https://skillicons.dev/icons?i=py,react,next,javascript,typescript,nodejs,java,git,fastapi,aws,docker,postgres,godot,threejs,photoshop)
